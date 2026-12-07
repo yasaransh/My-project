@@ -1,0 +1,12 @@
+complaint_id,student_name,room_number,category,description,urgency,priority,date,status
+C001,Aarav Sharma,101,Electrical,"Ceiling fan not working, makes a loud noise",High,High,2026-11-02,In Progress
+C002,Riya Verma,A-204,Plumbing,Water leakage from bathroom tap,High,High,2026-11-03,Resolved
+C003,Kabir Singh,312,Internet,Wi-Fi keeps disconnecting in the evening,Medium,Medium,2026-11-05,Pending
+C004,Meera Nair,B-110,Furniture,Study table drawer is broken,Low,Low,2026-11-06,Pending
+C005,Arjun Mehta,205,Cleanliness,Corridor not cleaned for two days,Medium,Medium,2026-11-08,Resolved
+C006,Sneha Iyer,A-204,Electrical,Tube light flickering,Low,Low,2026-11-10,Pending
+C007,Rohan Gupta,118,Plumbing,Flush tank keeps running,Medium,Medium,2026-11-12,In Progress
+C008,Ananya Das,B-301,Internet,No Wi-Fi signal in room,High,High,2026-11-15,Pending
+C009,Vikram Rao,222,Other,Window latch is loose,Low,Low,2026-11-18,Pending
+C010,Aryan,609,Internet,Speed,High,High,2026-11-27,Pending
+C011,Vishesh Anand,614,Furniture,furniture bada hai,High,High,2026-11-27,Pending
